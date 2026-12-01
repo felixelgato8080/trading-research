@@ -2,8 +2,8 @@
   "version": 2,
   "nombre": "divergencia",
   "inicio": "2026-09-08T01:09:08.916Z",
-  "ultima": "2026-11-30T22:22:11.381Z",
-  "pasadas": 299,
+  "ultima": "2026-12-01T15:52:47.106Z",
+  "pasadas": 300,
   "ajustes": {
     "modo": "4h1h",
     "div": {
@@ -40,6 +40,76 @@
   "vigencia": 60,
   "pendientes": [
     {
+      "par": "EURUSD=X",
+      "direccion": "LARGO",
+      "entrada": 1.089680790901184,
+      "stop": 1.0888975501060485,
+      "objetivo": 1.1013215780258179,
+      "rr": 14.862335053192233,
+      "apuntada": "2026-12-01T15:52:47.106Z",
+      "tSeñal": 1796133600,
+      "caducaEn": 1796349600,
+      "velasDeRetraso": 1
+    },
+    {
+      "par": "EURJPY=X",
+      "direccion": "LARGO",
+      "entrada": 173.8350067138672,
+      "stop": 173.72830657958986,
+      "objetivo": 176.07200622558594,
+      "rr": 20.965292376337555,
+      "apuntada": "2026-12-01T15:52:47.106Z",
+      "tSeñal": 1796137200,
+      "caducaEn": 1796353200,
+      "velasDeRetraso": 0
+    },
+    {
+      "par": "GBPJPY=X",
+      "direccion": "LARGO",
+      "entrada": 208.23500061035156,
+      "stop": 208.07440490722655,
+      "objetivo": 210.6529998779297,
+      "rr": 15.056438127089235,
+      "apuntada": "2026-12-01T15:52:47.106Z",
+      "tSeñal": 1796137200,
+      "caducaEn": 1796353200,
+      "velasDeRetraso": 0
+    }
+  ],
+  "abiertas": [
+    {
+      "par": "GBPUSD=X",
+      "direccion": "LARGO",
+      "entrada": 1.303186297416687,
+      "stop": 1.3020289421081543,
+      "objetivo": 1.3172800540924072,
+      "rr": 12.17755392126615,
+      "apuntada": "2026-12-01T15:52:47.106Z",
+      "tSeñal": 1796133600,
+      "caducaEn": 1796349600,
+      "velasDeRetraso": 1,
+      "abierta": "2026-12-01T15:52:47.106Z",
+      "tEntrada": 1796137200,
+      "entradaReal": 1.303186297416687,
+      "marca": 46.10078098784457
+    },
+    {
+      "par": "GBPUSD=X",
+      "direccion": "LARGO",
+      "entrada": 1.304886817932129,
+      "stop": 1.3038200736045837,
+      "objetivo": 1.3172800540924072,
+      "rr": 11.617813041291837,
+      "apuntada": "2026-12-01T15:52:47.106Z",
+      "tSeñal": 1796101200,
+      "caducaEn": 1796317200,
+      "velasDeRetraso": 10,
+      "abierta": "2026-12-01T15:52:47.106Z",
+      "tEntrada": 1796104800,
+      "entradaReal": 1.304886817932129,
+      "marca": 42.42814321433861
+    },
+    {
       "par": "NZDUSD=X",
       "direccion": "LARGO",
       "entrada": 0.5427113771438599,
@@ -49,10 +119,29 @@
       "apuntada": "2026-11-30T22:22:11.381Z",
       "tSeñal": 1796076000,
       "caducaEn": 1796292000,
-      "velasDeRetraso": 0
+      "velasDeRetraso": 0,
+      "abierta": "2026-12-01T15:52:47.106Z",
+      "tEntrada": 1796137200,
+      "entradaReal": 0.5427113771438599,
+      "marca": 42.81506144010968
+    },
+    {
+      "par": "NZDUSD=X",
+      "direccion": "LARGO",
+      "entrada": 0.5430945754051208,
+      "stop": 0.5427054464817047,
+      "objetivo": 0.5534340739250183,
+      "rr": 26.57088151949146,
+      "apuntada": "2026-12-01T15:52:47.106Z",
+      "tSeñal": 1796104800,
+      "caducaEn": 1796320800,
+      "velasDeRetraso": 9,
+      "abierta": "2026-12-01T15:52:47.106Z",
+      "tEntrada": 1796137200,
+      "entradaReal": 0.5430945754051208,
+      "marca": 42.81506144010968
     }
   ],
-  "abiertas": [],
   "cerradas": [
     {
       "par": "GBPUSD=X",
@@ -1981,18 +2070,18 @@
     }
   ],
   "vistoHasta": {
-    "EURUSD=X": 1796076000,
-    "GBPUSD=X": 1796076000,
-    "USDJPY=X": 1796076000,
-    "USDCHF=X": 1796076000,
-    "AUDUSD=X": 1796076000,
-    "USDCAD=X": 1796076000,
-    "NZDUSD=X": 1796076000,
-    "EURJPY=X": 1796076000,
-    "EURGBP=X": 1796076000,
-    "GBPJPY=X": 1796076000,
-    "AUDJPY=X": 1796076000,
-    "CADJPY=X": 1796076000
+    "EURUSD=X": 1796137200,
+    "GBPUSD=X": 1796137200,
+    "USDJPY=X": 1796137200,
+    "USDCHF=X": 1796137200,
+    "AUDUSD=X": 1796137200,
+    "USDCAD=X": 1796137200,
+    "NZDUSD=X": 1796137200,
+    "EURJPY=X": 1796137200,
+    "EURGBP=X": 1796137200,
+    "GBPJPY=X": 1796137200,
+    "AUDJPY=X": 1796137200,
+    "CADJPY=X": 1796137200
   },
   "discrepancias": []
 }
