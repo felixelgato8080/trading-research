@@ -2,8 +2,8 @@
   "version": 2,
   "nombre": "smc",
   "inicio": "2026-09-08T01:08:33.729Z",
-  "ultima": "2026-12-06T02:15:11.067Z",
-  "pasadas": 308,
+  "ultima": "2026-12-06T11:42:55.068Z",
+  "pasadas": 309,
   "ajustes": {
     "minHueco": 0.2,
     "minEmpuje": 2.5,
@@ -1349,7 +1349,7 @@
   ],
   "vistoHasta": {
     "EURUSD=X": 1796418000,
-    "GBPUSD=X": 1796421600,
+    "GBPUSD=X": 1796418000,
     "USDJPY=X": 1796414400,
     "USDCHF=X": 1796414400,
     "AUDUSD=X": 1796425200,
