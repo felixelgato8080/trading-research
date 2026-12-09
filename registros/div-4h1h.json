@@ -2,8 +2,8 @@
   "version": 2,
   "nombre": "divergencia",
   "inicio": "2026-09-08T01:09:08.916Z",
-  "ultima": "2026-12-09T05:34:00.449Z",
-  "pasadas": 315,
+  "ultima": "2026-12-09T20:38:07.260Z",
+  "pasadas": 316,
   "ajustes": {
     "modo": "4h1h",
     "div": {
@@ -39,7 +39,24 @@
   "costeBps": 0.6,
   "vigencia": 60,
   "pendientes": [],
-  "abiertas": [],
+  "abiertas": [
+    {
+      "par": "USDCHF=X",
+      "direccion": "CORTO",
+      "entrada": 0.8554999828338623,
+      "stop": 0.8565119802951813,
+      "objetivo": 0.8471599817276001,
+      "rr": 8.241128486026446,
+      "apuntada": "2026-12-09T20:38:07.260Z",
+      "tSeñal": 1796810400,
+      "caducaEn": 1797026400,
+      "velasDeRetraso": 10,
+      "abierta": "2026-12-09T20:38:07.260Z",
+      "tEntrada": 1796814000,
+      "entradaReal": 0.8555300235748291,
+      "marca": 65.22156559297773
+    }
+  ],
   "cerradas": [
     {
       "par": "GBPUSD=X",
@@ -2325,18 +2342,18 @@
     }
   ],
   "vistoHasta": {
-    "EURUSD=X": 1796792400,
-    "GBPUSD=X": 1796792400,
-    "USDJPY=X": 1796792400,
-    "USDCHF=X": 1796792400,
-    "AUDUSD=X": 1796792400,
-    "USDCAD=X": 1796792400,
-    "NZDUSD=X": 1796792400,
-    "EURJPY=X": 1796792400,
-    "EURGBP=X": 1796792400,
-    "GBPJPY=X": 1796792400,
-    "AUDJPY=X": 1796792400,
-    "CADJPY=X": 1796792400
+    "EURUSD=X": 1796846400,
+    "GBPUSD=X": 1796846400,
+    "USDJPY=X": 1796846400,
+    "USDCHF=X": 1796846400,
+    "AUDUSD=X": 1796846400,
+    "USDCAD=X": 1796846400,
+    "NZDUSD=X": 1796846400,
+    "EURJPY=X": 1796846400,
+    "EURGBP=X": 1796846400,
+    "GBPJPY=X": 1796846400,
+    "AUDJPY=X": 1796846400,
+    "CADJPY=X": 1796846400
   },
   "discrepancias": []
 }
