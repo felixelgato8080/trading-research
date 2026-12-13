@@ -2,8 +2,8 @@
   "version": 2,
   "nombre": "divergencia",
   "inicio": "2026-09-08T01:09:08.916Z",
-  "ultima": "2026-12-12T14:40:17.621Z",
-  "pasadas": 320,
+  "ultima": "2026-12-13T05:55:13.626Z",
+  "pasadas": 321,
   "ajustes": {
     "modo": "4h1h",
     "div": {
@@ -2385,7 +2385,7 @@
   ],
   "vistoHasta": {
     "EURUSD=X": 1797022800,
-    "GBPUSD=X": 1797022800,
+    "GBPUSD=X": 1797026400,
     "USDJPY=X": 1797019200,
     "USDCHF=X": 1797026400,
     "AUDUSD=X": 1797026400,
