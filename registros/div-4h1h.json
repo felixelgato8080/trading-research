@@ -2,8 +2,8 @@
   "version": 2,
   "nombre": "divergencia",
   "inicio": "2026-09-08T01:09:08.916Z",
-  "ultima": "2026-12-15T11:57:58.503Z",
-  "pasadas": 324,
+  "ultima": "2026-12-16T05:52:23.143Z",
+  "pasadas": 325,
   "ajustes": {
     "modo": "4h1h",
     "div": {
@@ -39,7 +39,56 @@
   "costeBps": 0.6,
   "vigencia": 60,
   "pendientes": [],
-  "abiertas": [],
+  "abiertas": [
+    {
+      "par": "GBPUSD=X",
+      "direccion": "LARGO",
+      "entrada": 1.284488558769226,
+      "stop": 1.2837085962295531,
+      "objetivo": 1.3062334060668945,
+      "rr": 27.879348291248277,
+      "apuntada": "2026-12-16T05:52:23.143Z",
+      "tSeñal": 1797368400,
+      "caducaEn": 1797584400,
+      "velasDeRetraso": 8,
+      "abierta": "2026-12-16T05:52:23.143Z",
+      "tEntrada": 1797372000,
+      "entradaReal": 1.284488558769226,
+      "marca": 34.760691422734865
+    },
+    {
+      "par": "USDJPY=X",
+      "direccion": "CORTO",
+      "entrada": 161.89999389648438,
+      "stop": 162.00780181884767,
+      "objetivo": 160.14199829101562,
+      "rr": 16.306738567362725,
+      "apuntada": "2026-12-16T05:52:23.143Z",
+      "tSeñal": 1797372000,
+      "caducaEn": 1797588000,
+      "velasDeRetraso": 7,
+      "abierta": "2026-12-16T05:52:23.143Z",
+      "tEntrada": 1797386400,
+      "entradaReal": 161.89999389648438,
+      "marca": 60.69255863711297
+    },
+    {
+      "par": "NZDUSD=X",
+      "direccion": "LARGO",
+      "entrada": 0.535905659198761,
+      "stop": 0.5354952871799469,
+      "objetivo": 0.5448997616767883,
+      "rr": 21.91694868480179,
+      "apuntada": "2026-12-16T05:52:23.143Z",
+      "tSeñal": 1797379200,
+      "caducaEn": 1797595200,
+      "velasDeRetraso": 5,
+      "abierta": "2026-12-16T05:52:23.143Z",
+      "tEntrada": 1797382800,
+      "entradaReal": 0.535905659198761,
+      "marca": 43.32222989596327
+    }
+  ],
   "cerradas": [
     {
       "par": "GBPUSD=X",
@@ -2409,18 +2458,18 @@
     }
   ],
   "vistoHasta": {
-    "EURUSD=X": 1797332400,
-    "GBPUSD=X": 1797332400,
-    "USDJPY=X": 1797332400,
-    "USDCHF=X": 1797332400,
-    "AUDUSD=X": 1797332400,
-    "USDCAD=X": 1797332400,
-    "NZDUSD=X": 1797332400,
-    "EURJPY=X": 1797332400,
-    "EURGBP=X": 1797332400,
-    "GBPJPY=X": 1797332400,
-    "AUDJPY=X": 1797332400,
-    "CADJPY=X": 1797332400
+    "EURUSD=X": 1797397200,
+    "GBPUSD=X": 1797397200,
+    "USDJPY=X": 1797397200,
+    "USDCHF=X": 1797397200,
+    "AUDUSD=X": 1797397200,
+    "USDCAD=X": 1797397200,
+    "NZDUSD=X": 1797397200,
+    "EURJPY=X": 1797397200,
+    "EURGBP=X": 1797397200,
+    "GBPJPY=X": 1797397200,
+    "AUDJPY=X": 1797397200,
+    "CADJPY=X": 1797397200
   },
   "discrepancias": []
 }
