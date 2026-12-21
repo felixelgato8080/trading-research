@@ -2,8 +2,8 @@
   "version": 2,
   "nombre": "divergencia",
   "inicio": "2026-09-08T01:09:08.916Z",
-  "ultima": "2026-12-20T21:27:41.903Z",
-  "pasadas": 342,
+  "ultima": "2026-12-21T05:18:50.168Z",
+  "pasadas": 343,
   "ajustes": {
     "modo": "4h1h",
     "div": {
@@ -2535,18 +2535,18 @@
     }
   ],
   "vistoHasta": {
-    "EURUSD=X": 1797631200,
-    "GBPUSD=X": 1797631200,
-    "USDJPY=X": 1797624000,
-    "USDCHF=X": 1797624000,
-    "AUDUSD=X": 1797631200,
-    "USDCAD=X": 1797631200,
-    "NZDUSD=X": 1797627600,
-    "EURJPY=X": 1797627600,
-    "EURGBP=X": 1797627600,
-    "GBPJPY=X": 1797627600,
-    "AUDJPY=X": 1797627600,
-    "CADJPY=X": 1797627600
+    "EURUSD=X": 1797829200,
+    "GBPUSD=X": 1797829200,
+    "USDJPY=X": 1797829200,
+    "USDCHF=X": 1797829200,
+    "AUDUSD=X": 1797829200,
+    "USDCAD=X": 1797829200,
+    "NZDUSD=X": 1797829200,
+    "EURJPY=X": 1797829200,
+    "EURGBP=X": 1797829200,
+    "GBPJPY=X": 1797829200,
+    "AUDJPY=X": 1797829200,
+    "CADJPY=X": 1797829200
   },
   "discrepancias": []
 }
