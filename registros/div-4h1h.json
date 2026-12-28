@@ -2,8 +2,8 @@
   "version": 2,
   "nombre": "divergencia",
   "inicio": "2026-09-08T01:09:08.916Z",
-  "ultima": "2026-12-28T11:11:49.915Z",
-  "pasadas": 366,
+  "ultima": "2026-12-28T22:18:35.306Z",
+  "pasadas": 367,
   "ajustes": {
     "modo": "4h1h",
     "div": {
@@ -38,20 +38,7 @@
   },
   "costeBps": 0.6,
   "vigencia": 60,
-  "pendientes": [
-    {
-      "par": "AUDUSD=X",
-      "direccion": "LARGO",
-      "entrada": 0.6507027745246887,
-      "stop": 0.6503768503665924,
-      "objetivo": 0.6541078090667725,
-      "rr": 10.447321738813097,
-      "apuntada": "2026-12-28T11:11:49.915Z",
-      "tSeñal": 1798419600,
-      "caducaEn": 1798635600,
-      "velasDeRetraso": 10
-    }
-  ],
+  "pendientes": [],
   "abiertas": [
     {
       "par": "GBPJPY=X",
@@ -72,18 +59,18 @@
     {
       "par": "AUDUSD=X",
       "direccion": "LARGO",
-      "entrada": 0.6491398811340332,
-      "stop": 0.6486766636371613,
+      "entrada": 0.6507027745246887,
+      "stop": 0.6503768503665924,
       "objetivo": 0.6541078090667725,
-      "rr": 10.724827896802418,
+      "rr": 10.447321738813097,
       "apuntada": "2026-12-28T11:11:49.915Z",
-      "tSeñal": 1798434000,
-      "caducaEn": 1798650000,
-      "velasDeRetraso": 6,
-      "abierta": "2026-12-28T11:11:49.915Z",
-      "tEntrada": 1798441200,
-      "entradaReal": 0.6491398811340332,
-      "marca": 42.29000285067907
+      "tSeñal": 1798419600,
+      "caducaEn": 1798635600,
+      "velasDeRetraso": 10,
+      "abierta": "2026-12-28T22:18:35.306Z",
+      "tEntrada": 1798470000,
+      "entradaReal": 0.6504064798355103,
+      "marca": 46.036103833323516
     }
   ],
   "cerradas": [
@@ -2746,21 +2733,42 @@
       "salida": 206.42300415039062,
       "r": -2.0836928408738693,
       "motivo": "STOP"
+    },
+    {
+      "par": "AUDUSD=X",
+      "direccion": "LARGO",
+      "entrada": 0.6491398811340332,
+      "stop": 0.6486766636371613,
+      "objetivo": 0.6541078090667725,
+      "rr": 10.724827896802418,
+      "apuntada": "2026-12-28T11:11:49.915Z",
+      "tSeñal": 1798434000,
+      "caducaEn": 1798650000,
+      "velasDeRetraso": 6,
+      "abierta": "2026-12-28T11:11:49.915Z",
+      "tEntrada": 1798441200,
+      "entradaReal": 0.6491398811340332,
+      "marca": 42.29000285067907,
+      "cerrada": "2026-12-28T22:18:35.306Z",
+      "tSalida": 1798444800,
+      "salida": 0.6485925316810608,
+      "r": -1.265707469600463,
+      "motivo": "STOP"
     }
   ],
   "vistoHasta": {
-    "EURUSD=X": 1798455600,
-    "GBPUSD=X": 1798455600,
-    "USDJPY=X": 1798455600,
-    "USDCHF=X": 1798455600,
-    "AUDUSD=X": 1798455600,
-    "USDCAD=X": 1798455600,
-    "NZDUSD=X": 1798455600,
-    "EURJPY=X": 1798455600,
-    "EURGBP=X": 1798455600,
-    "GBPJPY=X": 1798455600,
-    "AUDJPY=X": 1798455600,
-    "CADJPY=X": 1798455600
+    "EURUSD=X": 1798495200,
+    "GBPUSD=X": 1798495200,
+    "USDJPY=X": 1798495200,
+    "USDCHF=X": 1798495200,
+    "AUDUSD=X": 1798495200,
+    "USDCAD=X": 1798495200,
+    "NZDUSD=X": 1798495200,
+    "EURJPY=X": 1798495200,
+    "EURGBP=X": 1798495200,
+    "GBPJPY=X": 1798495200,
+    "AUDJPY=X": 1798495200,
+    "CADJPY=X": 1798495200
   },
   "discrepancias": []
 }
