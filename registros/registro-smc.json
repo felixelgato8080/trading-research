@@ -2,8 +2,8 @@
   "version": 2,
   "nombre": "smc",
   "inicio": "2026-09-08T01:08:33.729Z",
-  "ultima": "2026-12-31T14:19:59.218Z",
-  "pasadas": 375,
+  "ultima": "2026-12-31T21:19:30.368Z",
+  "pasadas": 376,
   "ajustes": {
     "minHueco": 0.2,
     "minEmpuje": 2.5,
@@ -17,7 +17,8 @@
   },
   "costeBps": 1,
   "vigencia": 60,
-  "pendientes": [
+  "pendientes": [],
+  "abiertas": [
     {
       "par": "USDJPY=X",
       "direccion": "CORTO",
@@ -28,10 +29,12 @@
       "apuntada": "2026-12-31T14:19:59.218Z",
       "tSeñal": 1798725600,
       "caducaEn": 1798941600,
-      "velasDeRetraso": 0
+      "velasDeRetraso": 0,
+      "abierta": "2026-12-31T21:19:30.368Z",
+      "tEntrada": 1798729200,
+      "entradaReal": 162.78799438476562
     }
   ],
-  "abiertas": [],
   "cerradas": [
     {
       "par": "AUDUSD=X",
@@ -1515,32 +1518,32 @@
     }
   ],
   "vistoHasta": {
-    "EURUSD=X": 1798725600,
-    "GBPUSD=X": 1798725600,
-    "USDJPY=X": 1798725600,
-    "USDCHF=X": 1798725600,
-    "AUDUSD=X": 1798725600,
-    "USDCAD=X": 1798725600,
-    "NZDUSD=X": 1798725600,
-    "EURJPY=X": 1798725600,
-    "EURGBP=X": 1798725600,
-    "EURCHF=X": 1798725600,
-    "EURAUD=X": 1798725600,
-    "EURCAD=X": 1798725600,
-    "GBPJPY=X": 1798725600,
-    "GBPCHF=X": 1798725600,
-    "GBPAUD=X": 1798725600,
-    "GBPCAD=X": 1798725600,
-    "AUDJPY=X": 1798725600,
-    "AUDNZD=X": 1798725600,
-    "AUDCAD=X": 1798725600,
-    "AUDCHF=X": 1798725600,
-    "CADJPY=X": 1798725600,
-    "CADCHF=X": 1798725600,
-    "CHFJPY=X": 1798725600,
-    "NZDJPY=X": 1798725600,
-    "NZDCAD=X": 1798725600,
-    "NZDCHF=X": 1798725600
+    "EURUSD=X": 1798750800,
+    "GBPUSD=X": 1798750800,
+    "USDJPY=X": 1798750800,
+    "USDCHF=X": 1798750800,
+    "AUDUSD=X": 1798750800,
+    "USDCAD=X": 1798750800,
+    "NZDUSD=X": 1798750800,
+    "EURJPY=X": 1798750800,
+    "EURGBP=X": 1798750800,
+    "EURCHF=X": 1798750800,
+    "EURAUD=X": 1798750800,
+    "EURCAD=X": 1798750800,
+    "GBPJPY=X": 1798750800,
+    "GBPCHF=X": 1798750800,
+    "GBPAUD=X": 1798750800,
+    "GBPCAD=X": 1798750800,
+    "AUDJPY=X": 1798750800,
+    "AUDNZD=X": 1798750800,
+    "AUDCAD=X": 1798750800,
+    "AUDCHF=X": 1798750800,
+    "CADJPY=X": 1798750800,
+    "CADCHF=X": 1798750800,
+    "CHFJPY=X": 1798750800,
+    "NZDJPY=X": 1798750800,
+    "NZDCAD=X": 1798750800,
+    "NZDCHF=X": 1798750800
   },
   "discrepancias": []
 }
