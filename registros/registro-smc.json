@@ -2,8 +2,8 @@
   "version": 2,
   "nombre": "smc",
   "inicio": "2026-09-08T01:08:33.729Z",
-  "ultima": "2027-01-02T05:52:56.518Z",
-  "pasadas": 380,
+  "ultima": "2027-01-02T13:28:58.903Z",
+  "pasadas": 381,
   "ajustes": {
     "minHueco": 0.2,
     "minEmpuje": 2.5,
